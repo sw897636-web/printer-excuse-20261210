@@ -3,14 +3,15 @@
 Writes one excuse line to /output/entry.txt: the funniest reason the
 printer never works exactly when you need it most.
 
-The line: the printer aces every rehearsal (the test page) and then,
-the second a real deadline shows up, it calls in sick — the machine
-delivering the excuse itself.
+The line: the printer is not broken at all — it saw the deadline
+coming and took PTO, a machine filing for leave like an employee
+ducking out of work, delivered in the clipped defensive voice of
+someone standing in front of a dead printer.
 """
 
 import os
 
-LINE = "It printed the test page fine, then saw the deadline and called in sick."
+LINE = "It's not broken, it saw the deadline and took PTO."
 
 
 def main() -> None:
