@@ -8,9 +8,9 @@ Entry for the [The Printer Excuse Open](https://make.fun/bounty/u-crisp-walrus-3
 
 ## The line
 
-> It's not broken, it saw the deadline and took PTO.
+> It printed the test page fine, then saw the deadline and called in sick.
 
-51 characters including the trailing newline (50 characters of text), one line. The printer is not broken at all — it saw the deadline coming and took PTO, a machine filing for leave like an employee ducking out of work.
+73 characters including the trailing newline (72 characters of text), one line. The printer passed its own test with flying colours, then took one look at the real deadline and called in sick — a machine pulling a sick day at the worst possible moment.
 
 ## How it works
 
